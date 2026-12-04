@@ -1,26 +1,85 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * Brand tokens (RS Brand Book, Claude Design project).
+ * Use these utilities (bg-deep, text-muted, border-line, bg-brand-gradient, …)
+ * instead of hard-coding colors.
+ */
+@theme {
+  --color-deep: #05258c;
+  --color-seam: #1670c8;
+  --color-bright: #1a8de8;
+  --color-cyan: #81d1d2;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-ink: #f5f7fa; /* page background */
+  --color-surface: #ffffff; /* cards */
+  --color-text: #0b1220;
+  --color-muted: #4c5670;
+  --color-faint: #7c87a0;
+  --color-line: rgb(5 37 140 / 0.14);
+  /* Form validation and send errors. */
+  --color-danger: #b42318;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --font-sans: var(--font-space-grotesk), "Segoe UI", system-ui, sans-serif;
+
+  --animate-pulse-dot: pulse-dot 1.8s ease-in-out infinite;
+
+  @keyframes pulse-dot {
+    0%,
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+    50% {
+      transform: scale(1.6);
+      opacity: 0.4;
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Signature gradient: 155°, deep blue through cyan. */
+@utility bg-brand-gradient {
+  background-image: linear-gradient(155deg, #05258c 0%, #1670c8 42%, #1a8de8 72%, #81d1d2 118%);
+}
+
+/* Faint seam-blue divider used between page sections. */
+@utility seam-rule {
+  height: 1px;
+  border: 0;
+  background-image: linear-gradient(90deg, transparent, var(--color-seam), transparent);
+  opacity: 0.6;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-ink);
+    background-image:
+      radial-gradient(rgb(5 37 140 / 0.09) 1px, transparent 1px),
+      radial-gradient(900px 520px at 85% -10%, rgb(26 141 232 / 0.1), transparent 60%),
+      radial-gradient(700px 420px at -5% 5%, rgb(5 37 140 / 0.06), transparent 55%);
+    background-size: 24px 24px, auto, auto;
+    color: var(--color-text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a {
+    color: var(--color-bright);
+    transition: color 150ms;
+  }
+
+  a:hover {
+    color: var(--color-cyan);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-bright);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-dot {
+    animation: none;
+  }
 }

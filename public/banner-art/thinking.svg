@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" preserveAspectRatio="xMaxYMid slice"><g fill="none" stroke="#fff">
+<path d="M295,260 Q323,226.4 351,260" stroke-width="0.98" opacity="0.23"/>
+<path d="M295,260 Q351,192.8 407,260" stroke-width="0.86" opacity="0.19"/>
+<path d="M295,260 Q379,159.2 463,260" stroke-width="0.72" opacity="0.14"/>
+<path d="M295,260 Q407,125.6 519,260" stroke-width="0.71" opacity="0.14"/>
+<path d="M295,260 Q435,92 575,260" stroke-width="0.65" opacity="0.12"/>
+<path d="M351,260 Q379,226.4 407,260" stroke-width="1.15" opacity="0.29"/>
+<path d="M351,260 Q407,192.8 463,260" stroke-width="0.79" opacity="0.17"/>
+<path d="M351,260 Q435,159.2 519,260" stroke-width="2" opacity="0.95"/>
+<path d="M351,260 Q463,125.6 575,260" stroke-width="0.71" opacity="0.14"/>
+<path d="M407,260 Q435,226.4 463,260" stroke-width="1.09" opacity="0.27"/>
+<path d="M407,260 Q463,192.8 519,260" stroke-width="0.81" opacity="0.18"/>
+<path d="M407,260 Q491,159.2 575,260" stroke-width="0.78" opacity="0.16"/>
+<path d="M463,260 Q491,226.4 519,260" stroke-width="0.99" opacity="0.24"/>
+<path d="M463,260 Q519,192.8 575,260" stroke-width="2" opacity="0.95"/>
+<path d="M519,260 Q547,226.4 575,260" stroke-width="1.03" opacity="0.25"/>
+</g><g stroke="#fff" stroke-width="1.2" fill-opacity=".9">
+<rect x="281" y="262" width="28" height="18" rx="4" fill="#0b2f8f"/>
+<rect x="337" y="262" width="28" height="18" rx="4" fill="#0b2f8f"/>
+<rect x="393" y="262" width="28" height="18" rx="4" fill="#0b2f8f"/>
+<rect x="449" y="262" width="28" height="18" rx="4" fill="#0b2f8f"/>
+<rect x="505" y="262" width="28" height="18" rx="4" fill="#fff"/>
+<rect x="561" y="262" width="28" height="18" rx="4" fill="#fff"/>
+</g><g fill="#fff">
+<rect x="508" y="36" width="9" height="9" rx="1.5" opacity="0.62"/>
+<rect x="519" y="36" width="9" height="9" rx="1.5" opacity="0.24"/>
+<rect x="530" y="36" width="9" height="9" rx="1.5" opacity="0.1"/>
+<rect x="541" y="36" width="9" height="9" rx="1.5" opacity="0.07"/>
+<rect x="552" y="36" width="9" height="9" rx="1.5" opacity="0.05"/>
+<rect x="563" y="36" width="9" height="9" rx="1.5" opacity="0.05"/>
+<rect x="508" y="47" width="9" height="9" rx="1.5" opacity="0.32"/>
+<rect x="519" y="47" width="9" height="9" rx="1.5" opacity="0.56"/>
+<rect x="530" y="47" width="9" height="9" rx="1.5" opacity="0.34"/>
+<rect x="541" y="47" width="9" height="9" rx="1.5" opacity="0.12"/>
+<rect x="552" y="47" width="9" height="9" rx="1.5" opacity="0.05"/>
+<rect x="563" y="47" width="9" height="9" rx="1.5" opacity="0.05"/>
+<rect x="508" y="58" width="9" height="9" rx="1.5" opacity="0.09"/>
+<rect x="519" y="58" width="9" height="9" rx="1.5" opacity="0.29"/>
+<rect x="530" y="58" width="9" height="9" rx="1.5" opacity="0.55"/>
+<rect x="541" y="58" width="9" height="9" rx="1.5" opacity="0.33"/>
+<rect x="552" y="58" width="9" height="9" rx="1.5" opacity="0.11"/>
+<rect x="563" y="58" width="9" height="9" rx="1.5" opacity="0.06"/>
+<rect x="508" y="69" width="9" height="9" rx="1.5" opacity="0.07"/>
+<rect x="519" y="69" width="9" height="9" rx="1.5" opacity="0.12"/>
+<rect x="530" y="69" width="9" height="9" rx="1.5" opacity="0.32"/>
+<rect x="541" y="69" width="9" height="9" rx="1.5" opacity="0.5"/>
+<rect x="552" y="69" width="9" height="9" rx="1.5" opacity="0.3"/>
+<rect x="563" y="69" width="9" height="9" rx="1.5" opacity="0.12"/>
+<rect x="508" y="80" width="9" height="9" rx="1.5" opacity="0.05"/>
+<rect x="519" y="80" width="9" height="9" rx="1.5" opacity="0.05"/>
+<rect x="530" y="80" width="9" height="9" rx="1.5" opacity="0.12"/>
+<rect x="541" y="80" width="9" height="9" rx="1.5" opacity="0.3"/>
+<rect x="552" y="80" width="9" height="9" rx="1.5" opacity="0.61"/>
+<rect x="563" y="80" width="9" height="9" rx="1.5" opacity="0.25"/>
+<rect x="508" y="91" width="9" height="9" rx="1.5" opacity="0.05"/>
+<rect x="519" y="91" width="9" height="9" rx="1.5" opacity="0.05"/>
+<rect x="530" y="91" width="9" height="9" rx="1.5" opacity="0.05"/>
+<rect x="541" y="91" width="9" height="9" rx="1.5" opacity="0.13"/>
+<rect x="552" y="91" width="9" height="9" rx="1.5" opacity="0.33"/>
+<rect x="563" y="91" width="9" height="9" rx="1.5" opacity="0.62"/>
+</g><g font-family="JetBrains Mono, ui-monospace, monospace" fill="#fff"><text x="496" y="64" text-anchor="end" font-size="12" opacity="0.7">softmax(QKᵀ/√d)·V</text><text x="496" y="84" text-anchor="end" font-size="11" opacity="0.55">tokens → ideas</text><text x="295" y="306" text-anchor="middle" font-size="12" opacity="0.7">t₁</text><text x="575" y="306" text-anchor="middle" font-size="12" opacity="0.7">tₙ</text></g></svg>

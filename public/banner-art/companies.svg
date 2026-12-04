@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" preserveAspectRatio="xMaxYMid slice"><defs><radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><g stroke="#fff">
+<ellipse cx="440" cy="175" rx="40" ry="38" fill="none" stroke-width=".7" opacity="0.22"/>
+<ellipse cx="440" cy="175" rx="80" ry="76" fill="none" stroke-width=".7" opacity="0.16"/>
+<ellipse cx="440" cy="175" rx="120" ry="114" fill="none" stroke-width=".7" opacity="0.1"/>
+<line x1="440" y1="63" x2="509.4" y2="84.4" stroke-width="0.8" opacity="0.3"/>
+<line x1="440" y1="63" x2="552.2" y2="209.6" stroke-width="0.5" opacity="0.12"/>
+<line x1="440" y1="63" x2="440" y2="175" stroke-width="1" opacity="0.4"/>
+<line x1="509.4" y1="84.4" x2="552.2" y2="140.4" stroke-width="0.8" opacity="0.3"/>
+<line x1="509.4" y1="84.4" x2="509.4" y2="265.6" stroke-width="0.5" opacity="0.12"/>
+<line x1="509.4" y1="84.4" x2="440" y2="175" stroke-width="1" opacity="0.4"/>
+<line x1="552.2" y1="140.4" x2="552.2" y2="209.6" stroke-width="0.8" opacity="0.3"/>
+<line x1="552.2" y1="140.4" x2="440" y2="287" stroke-width="0.5" opacity="0.12"/>
+<line x1="552.2" y1="140.4" x2="440" y2="175" stroke-width="1" opacity="0.4"/>
+<line x1="552.2" y1="209.6" x2="509.4" y2="265.6" stroke-width="0.8" opacity="0.3"/>
+<line x1="552.2" y1="209.6" x2="370.6" y2="265.6" stroke-width="0.5" opacity="0.12"/>
+<line x1="552.2" y1="209.6" x2="440" y2="175" stroke-width="1" opacity="0.4"/>
+<line x1="509.4" y1="265.6" x2="440" y2="287" stroke-width="0.8" opacity="0.3"/>
+<line x1="509.4" y1="265.6" x2="327.8" y2="209.6" stroke-width="0.5" opacity="0.12"/>
+<line x1="509.4" y1="265.6" x2="440" y2="175" stroke-width="1" opacity="0.4"/>
+<line x1="440" y1="287" x2="370.6" y2="265.6" stroke-width="0.8" opacity="0.3"/>
+<line x1="440" y1="287" x2="327.8" y2="140.4" stroke-width="0.5" opacity="0.12"/>
+<line x1="440" y1="287" x2="440" y2="175" stroke-width="1" opacity="0.4"/>
+<line x1="370.6" y1="265.6" x2="327.8" y2="209.6" stroke-width="0.8" opacity="0.3"/>
+<line x1="370.6" y1="265.6" x2="370.6" y2="84.4" stroke-width="0.5" opacity="0.12"/>
+<line x1="370.6" y1="265.6" x2="440" y2="175" stroke-width="1.8" opacity="0.85"/>
+<line x1="327.8" y1="209.6" x2="327.8" y2="140.4" stroke-width="0.8" opacity="0.3"/>
+<line x1="327.8" y1="209.6" x2="440" y2="63" stroke-width="0.5" opacity="0.12"/>
+<line x1="327.8" y1="209.6" x2="440" y2="175" stroke-width="1.8" opacity="0.85"/>
+<line x1="327.8" y1="140.4" x2="370.6" y2="84.4" stroke-width="0.8" opacity="0.3"/>
+<line x1="327.8" y1="140.4" x2="509.4" y2="84.4" stroke-width="0.5" opacity="0.12"/>
+<line x1="327.8" y1="140.4" x2="440" y2="175" stroke-width="1.8" opacity="0.85"/>
+<line x1="370.6" y1="84.4" x2="440" y2="63" stroke-width="0.8" opacity="0.3"/>
+<line x1="370.6" y1="84.4" x2="552.2" y2="140.4" stroke-width="0.5" opacity="0.12"/>
+<line x1="370.6" y1="84.4" x2="440" y2="175" stroke-width="1.8" opacity="0.85"/>
+<circle cx="440" cy="63" r="5" fill="#0b2f8f" stroke-width="1.4" opacity="0.85"/>
+<circle cx="509.4" cy="84.4" r="5" fill="#0b2f8f" stroke-width="1.4" opacity="0.85"/>
+<circle cx="552.2" cy="140.4" r="5" fill="#0b2f8f" stroke-width="1.4" opacity="0.85"/>
+<circle cx="552.2" cy="209.6" r="5" fill="#0b2f8f" stroke-width="1.4" opacity="0.85"/>
+<circle cx="509.4" cy="265.6" r="5" fill="#0b2f8f" stroke-width="1.4" opacity="0.85"/>
+<circle cx="440" cy="287" r="5" fill="#0b2f8f" stroke-width="1.4" opacity="0.85"/>
+<circle cx="370.6" cy="265.6" r="5" fill="#0b2f8f" stroke-width="1.4" opacity="0.85"/>
+<circle cx="327.8" cy="209.6" r="5" fill="#0b2f8f" stroke-width="1.4" opacity="0.85"/>
+<circle cx="327.8" cy="140.4" r="5" fill="#0b2f8f" stroke-width="1.4" opacity="0.85"/>
+<circle cx="370.6" cy="84.4" r="7" fill="#fff" stroke-width="1.4"/></g>
+<circle cx="440" cy="175" r="46" fill="url(#glow)" opacity="0.6"/><circle cx="440" cy="175" r="25.3" fill="none" stroke="#fff" stroke-width="1.2" opacity=".55"/><circle cx="440" cy="175" r="11" fill="#fff"/>
+<g font-family="JetBrains Mono, ui-monospace, monospace"><text x="440" y="180" text-anchor="middle" font-size="14" fill="#05258C">Σ</text><text x="590" y="330" text-anchor="end" font-size="12" fill="#fff" opacity="0.7">pattern = f(v₁ … v₁₀)</text></g></svg>
