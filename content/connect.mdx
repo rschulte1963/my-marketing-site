@@ -1,0 +1,30 @@
+export const metadata = {
+  title: "Connect",
+  description:
+    "Contact Robert Schulte about advisory and board roles, partnerships, or a general question, or subscribe to his essays on Substack.",
+};
+
+<Hero current="/connect" art="/banner-art/connect.svg" pill="Open door">
+
+# Let's build what's next.
+
+Advisory, board, partnership, or just a general question — pick what fits below.
+
+</Hero>
+
+<SubscribeCard placement="start" title="Subscribe on Substack" href="https://substack.com/@rschulte1963" button="Subscribe →">
+  Essays on AI-native, outcome-based business building.
+</SubscribeCard>
+
+<ContactForm
+  topics={[
+    { label: "Advisory / Board", messageLabel: "What's the opportunity?", placeholder: "Tell me about the board or advisory role…", submit: "Send advisory inquiry" },
+    { label: "Partnership", messageLabel: "What are you proposing?", placeholder: "Tell me about the partnership or collaboration…", submit: "Send partnership inquiry" },
+    { label: "General", messageLabel: "Message", placeholder: "What's on your mind?", submit: "Send message" },
+  ]}
+  sentMessage="Thanks. Your message has been sent, and I'll reply by email."
+  failedMessage="Your message couldn't be sent. Please try again in a moment, or message me on LinkedIn."
+  invalidMessage="Please check the highlighted fields."
+/>
+
+<LinkCard prompt="Prefer LinkedIn?" href="https://www.linkedin.com/in/robertschulte/" button="Message on LinkedIn →" />
